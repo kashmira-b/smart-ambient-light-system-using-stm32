@@ -1,6 +1,6 @@
 # Automatic Backlight Control System (STM32L476RG Simulation)
 
-This project implements an automatic backlight control system for the STM32L476RG (NUCLEO-L476RG). It is designed to work in a simulated environment where ambient light sensor values and I2C communication are mocked.
+This project implements an automatic backlight control system for the STM32L476RG . It is designed to work in a simulated environment where ambient light sensor values and I2C communication are mocked.
 
 > [!IMPORTANT]
 > **Sensor values are simulated for demonstration.** This project does not require physical hardware to run the logic, but the code structure follows production-grade STM32 HAL conventions.
