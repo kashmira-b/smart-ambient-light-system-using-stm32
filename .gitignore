@@ -1,7 +1,6 @@
 # Build artifacts
 backlight_sim
 *.o
-sim_log.txt
 
 # OS-specific
 .DS_Store

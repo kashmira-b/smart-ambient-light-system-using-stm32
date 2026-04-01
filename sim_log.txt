@@ -1,0 +1,55 @@
+[362404580] [INFO] Logging system initialized.
+[362404581] [INFO] Automatic Backlight Control System Ready.
+[362404581] [INFO] I2C: Started IT read from reg 0x00
+[362404640] [INFO] I2C: Data ready, triggering callback (Lux: 949.7)
+[362404640] [INFO] Filter Update: Raw=949.0, Filtered=949.0
+[362404641] [INFO] Backlight PWM updated to 95.4%
+[362404641] [INFO] System entering SLEEP mode...
+[362405646] [INFO] System Woke Up from Sleep.
+[362405658] [INFO] I2C: Started IT read from reg 0x00
+[362405719] [INFO] I2C: Data ready, triggering callback (Lux: 893.3)
+[362405719] [INFO] Filter Update: Raw=893.0, Filtered=921.0
+[362405720] [INFO] Backlight PWM updated to 92.9%
+[362405720] [INFO] System entering SLEEP mode...
+[362406725] [INFO] System Woke Up from Sleep.
+[362406737] [INFO] I2C: Started IT read from reg 0x00
+[362406787] [INFO] I2C: Data ready, triggering callback (Lux: 728.3)
+[362406787] [INFO] Filter Update: Raw=728.0, Filtered=856.7
+[362406787] [INFO] Backlight PWM updated to 87.1%
+[362406787] [INFO] System entering SLEEP mode...
+[362407792] [INFO] System Woke Up from Sleep.
+[362407806] [INFO] I2C: Started IT read from reg 0x00
+[362407866] [INFO] I2C: Data ready, triggering callback (Lux: 493.3)
+[362407866] [INFO] Filter Update: Raw=493.0, Filtered=765.8
+[362407866] [INFO] Backlight PWM updated to 78.9%
+[362407867] [INFO] System entering SLEEP mode...
+[362408872] [INFO] System Woke Up from Sleep.
+[362408884] [INFO] I2C: Started IT read from reg 0x00
+[362408934] [INFO] I2C: Data ready, triggering callback (Lux: 266.3)
+[362408935] [INFO] Filter Update: Raw=266.0, Filtered=665.8
+[362408935] [INFO] Backlight PWM updated to 69.9%
+[362408935] [INFO] System entering SLEEP mode...
+[362409940] [INFO] System Woke Up from Sleep.
+[362409952] [INFO] I2C: Started IT read from reg 0x00
+[362410004] [INFO] I2C: Data ready, triggering callback (Lux: 100.4)
+[362410005] [INFO] Filter Update: Raw=100.0, Filtered=571.5
+[362410005] [INFO] Backlight PWM updated to 61.4%
+[362410005] [INFO] System entering SLEEP mode...
+[362411010] [INFO] System Woke Up from Sleep.
+[362411022] [INFO] I2C: Started IT read from reg 0x00
+[362411072] [INFO] I2C: Data ready, triggering callback (Lux: 50.3)
+[362411073] [INFO] Filter Update: Raw=50.0, Filtered=497.0
+[362411073] [INFO] Backlight PWM updated to 54.7%
+[362411073] [INFO] System entering SLEEP mode...
+[362412078] [INFO] System Woke Up from Sleep.
+[362412091] [INFO] I2C: Started IT read from reg 0x00
+[362412152] [INFO] I2C: Data ready, triggering callback (Lux: 124.7)
+[362412152] [INFO] Filter Update: Raw=124.0, Filtered=450.4
+[362412153] [INFO] Backlight PWM updated to 50.5%
+[362412153] [INFO] System entering SLEEP mode...
+[362413158] [INFO] System Woke Up from Sleep.
+[362413171] [INFO] I2C: Started IT read from reg 0x00
+[362413221] [INFO] I2C: Data ready, triggering callback (Lux: 302.3)
+[362413221] [INFO] Filter Update: Raw=302.0, Filtered=433.9
+[362413222] [INFO] Backlight PWM updated to 49.0%
+[362413222] [INFO] System entering SLEEP mode...
